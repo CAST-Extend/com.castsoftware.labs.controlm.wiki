@@ -108,7 +108,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 * Check Analysis Unit content
   * Check at least that the **AU content** has a reasonable number of Control-M objects, in line with the source code delivered.    
-![AU content](https://github.com/CAST-Extend/com.castsoftware.labs.aps.generator/blob/main/APS_generator_AU_Content.JPG) 
+![AU content](https://github.com/CAST-Extend/com.castsoftware.labs.controlm/blob/main/AU_Content.JPG) 
 
 
 - Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
@@ -130,10 +130,8 @@ Custom objects will be created in Analysis Service as follow:
 ## List of links between custom objects
 | link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink | APS_APPL_DEFN   |  CallTo_APS_PROG_DEFN  | Call from Application definition file to APS Program|
-| callLink | APS_APPL_DEFN	 |  CallTo_APS_SCREEN  | Call from Application definition file to APS Screen|
+| includeLink | CTMSchedule|  CTMJob| |
 
-BEGIN_PROGRAM and END_PROGRAM : these are the tags inserted by CAST preprocessor  to help the UA engine.       
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
