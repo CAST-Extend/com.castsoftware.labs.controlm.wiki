@@ -35,8 +35,7 @@ CTMSchedule
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your  application use Control-M scheduler.
- 
+When your  application use Control-M scheduler. This extension creates Schedule and Job object. Use case of the extension is for Imaging. Has no impact on TCC.  
 
 <a name="usecases"></a>
 ## Use cases
