@@ -70,10 +70,7 @@ Once registered, this extension is integrated into a manual process of a Univers
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-Source code should be delivered into separate folders for each type.
 
-The source code need to be delivered in ASCII or UTF-8 encoding.
-Each program / panel / report should come into a separate source files* with the following file extensions (they will be set by the preprocessor):   
 
 | Source Type         | Required Extension|  Mandatory/Optional |  
 | ------------------- | ----------------- |  ------------------ |
@@ -82,7 +79,7 @@ Each program / panel / report should come into a separate source files* with the
 
 <a name="preprocessing "></a>
 ## Preprocessing  
-Preprocessing with start_appl.py is required to get correct results.   
+N/A
 
 Create manually a **single Analysis Unit** for all the languages and select the **root** of source code in **Deploy folder**.  
 CAST-MS screen-shot:   
