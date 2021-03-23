@@ -149,7 +149,9 @@ None
 None
 
 <a name="limitations"></a>
-None
+Possible enhancements:
+link between CTMJob to JCL job.
+
 <a name="rn"></a>
 # Release Notes
 ## Version 1.0.0
