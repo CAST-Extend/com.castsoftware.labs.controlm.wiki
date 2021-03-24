@@ -73,8 +73,8 @@ Once registered, this extension is integrated into a manual process of a Univers
 
 | Source Type         | Required Extension|  Mandatory/Optional |  
 | ------------------- | ----------------- |  ------------------ |
-| CTMJob    | *.XML             |                     | 
-| CTMSchedule      | *.XML            |  |
+| CTMJob    | *.XML_CONTROLM|                     | 
+| CTMSchedule      | *.XML_CONTROLM|  |
 
 <a name="preprocessing "></a>
 ## Preprocessing  
