@@ -30,7 +30,9 @@ This extension adds support for **BMC Control-M** source code.
 It modelize the main artifacts as following.
 
 CTMJob
-CTMSchedule
+CTMFoldername
+CTMCondname
+
 
 
 <a name="situation"></a>
@@ -48,7 +50,7 @@ This extension provides the following support:
 
 | Knowledge Discovery | FP count  | Sizing | Quality |
 |:-------------------:|:---------:|:------:|:-------:|
-| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)| 
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)| 
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -79,8 +81,7 @@ Once registered, this extension is integrated into a manual process of a Univers
 
 | Source Type         | Required Extension|  Mandatory/Optional |  
 | ------------------- | ----------------- |  ------------------ |
-| CTMJob    | *.XML_CONTROLM|                     | 
-| CTMSchedule      | *.XML_CONTROLM|  |
+| CTM Schedule Definition file    | *.XML_CONTROLM|                     | 
 
 <a name="preprocessing "></a>
 ## Preprocessing  
@@ -113,9 +114,6 @@ As for any analysis, the following checks must be performed in order to ensure c
 ![AU content](https://github.com/CAST-Extend/com.castsoftware.labs.controlm/blob/main/AU_Content.JPG) 
 
 
-- Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
-- Adapt the LanguagePattern.xml's regexp if needed.   
-
 <a name="expect"></a>
 # What results can you expect?
 Custom objects will be created in Analysis Service as follow:
@@ -126,13 +124,17 @@ Custom objects will be created in Analysis Service as follow:
 | ------------|----------------------|
 | 3806005     | CTMSchedule|
 | 3806006     | CTMJob       |
+| 3806008     | CTMFoldername       |
+| 3806010    | CTMCondname       |
 
 
 <a name="links"></a>
 ## List of links between custom objects
 | link type| Caller type     | Callee type     | Detection pattern (as of v1.1.0)    | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| includeLink | CTMSchedule|  CTMJob| |
+| callLink | CTMJob|  CTMCondname| |
+| callLink | CTMCondname|  CTMJob| |
+| matchLink | CTMJob|  JCL Job| |
 
 
 <a name="graphical"></a>
@@ -151,10 +153,11 @@ None
 None
 
 <a name="limitations"></a>
-Possible enhancements:
-link between CTMJob to JCL job.
 
 <a name="rn"></a>
 # Release Notes
 ## Version 1.0.0
 Initial version created by Labs Community.
+
+## Version 1.0.1
+Extension updated to support Control M version 9.20
