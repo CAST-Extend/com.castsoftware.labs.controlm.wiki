@@ -111,7 +111,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 * Check Analysis Unit content
   * Check at least that the **AU content** has a reasonable number of Control-M objects, in line with the source code delivered.    
-![AU content](https://github.com/CAST-Extend/com.castsoftware.labs.controlm/blob/main/AU_Content.JPG) 
+![AU content](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.controlm/main/CMS%20Objects%20view.jpg) 
 
 
 <a name="expect"></a>
