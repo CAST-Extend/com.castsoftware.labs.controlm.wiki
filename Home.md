@@ -164,3 +164,6 @@ Extension updated to support Control M version 9.20
 
 ## Version 1.0.2
 Uncommented AU active check.
+
+## Version 1.0.3
+Added Linux compatability
