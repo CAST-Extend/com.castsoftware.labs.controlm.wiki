@@ -76,6 +76,13 @@ Once registered, this extension is integrated into a manual process of a Univers
 # Operation instructions
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
+1.use the CTMTLB utility within a JCL job to generate an output file in DAXML format.
+The input parameters required for the utility are documented in the following BMC documentation links.
+
+[text](https://community.bmc.com/s/news/aA3cx0000002ErhCAE/zos-ctm-seamless-job-definition-export-import-between-environments) <- Sample JCL for Control M schedule export is available in this link
+[text](https://documents.bmc.com/supportu/INC/9.0.22/en-US/INCONTROL_for_zOS_Utilities_Guide/Control-M_Utilities.htm#CTMTLBProduceXMLandCTMBLTUtilityFiles
+)
+[text](https://documents.bmc.com/supportu/INC/9.0.22/en-US/INCONTROL_for_zOS_Utilities_Guide/Control-M_Utilities.htm)
 
 
 
