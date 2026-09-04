@@ -78,6 +78,7 @@ Once registered, this extension is integrated into a manual process of a Univers
 ## Source preparation and analysis configuration instructions
 
 1.Use control M enterprise manager tool to export schedule definition in XML format.
+
 2.If control M enterprise manager tool is not available, use the CTMTLB utility within a JCL job to generate an output file in DAXML format.
 The input parameters required for the utility are documented in the following BMC documentation links.
 
