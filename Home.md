@@ -184,4 +184,4 @@ Added Linux compatability
 
 
 ## Version 1.0.4
-support new MEMNANE 
+support MEMNANE parameter 
