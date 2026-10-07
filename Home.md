@@ -182,6 +182,7 @@ Uncommented AU active check.
 ## Version 1.0.3
 Added Linux compatability
 
-
 ## Version 1.0.4
 support MEMNANE parameter 
+## Version 1.0.5
+added new properties
