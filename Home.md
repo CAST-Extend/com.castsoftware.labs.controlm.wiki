@@ -186,3 +186,5 @@ Added Linux compatability
 support MEMNANE parameter 
 ## Version 1.0.5
 added new properties
+## Version 1.0.6
+added new properties
