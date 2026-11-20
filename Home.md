@@ -188,3 +188,5 @@ support MEMNANE parameter
 added new properties
 ## Version 1.0.6
 added new properties
+## Version 1.0.7
+Fixed bug
