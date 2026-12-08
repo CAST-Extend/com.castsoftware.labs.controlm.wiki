@@ -190,3 +190,5 @@ added new properties
 added new properties
 ## Version 1.0.7
 Fixed bug
+## Version 1.0.8
+Fixed issue in the object full name
