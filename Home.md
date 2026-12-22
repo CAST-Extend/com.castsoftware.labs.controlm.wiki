@@ -192,3 +192,6 @@ added new properties
 Fixed bug
 ## Version 1.0.8
 Fixed issue in the object full name
+## Version 1.0.9
+Distributed Control-M support: command lines expanded from %%ZZZLONGCMD, new command kinds and a command target, and an placeholder file.
+Nine extra job attributes and two command properties.
